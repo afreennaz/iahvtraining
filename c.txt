@@ -1,0 +1,24 @@
+• Setup help (installing Git or connecting SSH/credentials)
+• A specific workflow (branching, rebasing, or fixing a merge conflict)
+• British slang/definitions (if you meant the informal noun)
+GitHub
+GitHub · Change is constant. GitHub keeps you ahead ...
+18 Dec 2026 — Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open...
+Git
+Git
+# Git Git Git is a free and open source distributed version control system designed to handle everything from small to very large ...
+Wikipedia
+Git - Wikipedia
+##### Git | Git | Git | | --- | --- | | Show dark mode logo Show light mode logo Show both | Show dark mode logo Show light mode l...
+YouTube·NetworkChuck
+1m
+you need to learn Git RIGHT NOW!!
+GeeksforGeeks
+Git Introduction - GeeksforGeeks
+17 Sept 2026 — # Git Introduction Stores snapshots of the entire tree and optimizes storage internally using compression and delta encoding. ## C...
+YouTube·Coder Coder
+55:54
+Learn Git & GitHub for Beginners | (2026) Tutorial
+YouTube·GitHub
+2m
+A brief introduction to Git for beginners | GitHub
