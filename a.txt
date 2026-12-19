@@ -2,5 +2,4 @@
 • git clone <url> — Copy an existing remote repository and its history.
 • git status — Check modified, staged, and untracked files.
 • git add . — Stage changes for the next commit.
-• git commit -m "message" — Save staged changes to history.
-• git pull / git push — Download and merge remote updates, or upload your commits.
+•

@@ -1,0 +1,4 @@
+•  A project folder containing your files plus a hidden .git history database.
+• Three states: Edit in the working directory, stage specific changes with git add, and record a permanent snapshot with git commit.
+• Branches & merges: Split off parallel lines of work (like features or fixes) and combine them back together.
+• Remotes: Sync local work with hosted platforms like GitHub, GitLab, or Bitbucket using git clone, git pull, and git push.
